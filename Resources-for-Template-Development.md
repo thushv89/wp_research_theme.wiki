@@ -1,0 +1,22 @@
+## Action Hooks
+Reference: [WP Ref](https://codex.wordpress.org/Plugin_API/Action_Reference)
+Actions are things I can execute or executed automatically with wordpress, that I can later use to write functions with such as `if action (hook) passed then do this`.
+
+## Check Browser support for fancy CSS/HTML 
+Reference: [CanIUse](http://caniuse.com/)
+Use this to check the browser support for new CSS that you might be giving second thoughts of using
+
+## Migrating from Bootstrap v3 => v4
+Reference: [Migration](https://v4-alpha.getbootstrap.com/migration/)
+This is not easy. Many things have changed. Few examples are,
+* dropped col-xs-n => replaced with col-n
+* dropped .well => replaced with cards
+* navbar structure changed
+
+## Page Jumps
+Reference: [W3School](https://www.w3schools.com/bootstrap/tryit.asp?filename=trybs_scrollspy&stacked=h )
+Reference: [Wordpress](https://en.support.wordpress.com/splitting-content/page-jumps/#wrapper)
+Hyper links within a page you can used to navigate within it
+
+## If needed to learn more about Side Navbar (Like the one on bootstrap page)
+Reference: [CodingEverything](http://www.codingeverything.com/2014/02/BootstrapDocsSideBar.html)
