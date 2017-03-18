@@ -20,3 +20,6 @@ Hyper links within a page you can used to navigate within it
 
 ## If needed to learn more about Side Navbar (Like the one on bootstrap page)
 Reference: [CodingEverything](http://www.codingeverything.com/2014/02/BootstrapDocsSideBar.html)<br/>
+
+## Social Share
+Reference: [Site](http://crunchify.com/how-to-create-social-sharing-button-without-any-plugin-and-script-loading-wordpress-speed-optimization-goal/)
