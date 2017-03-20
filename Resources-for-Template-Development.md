@@ -23,3 +23,9 @@ Reference: [CodingEverything](http://www.codingeverything.com/2014/02/BootstrapD
 
 ## Social Share
 Reference: [Site](http://crunchify.com/how-to-create-social-sharing-button-without-any-plugin-and-script-loading-wordpress-speed-optimization-goal/)
+
+## Scrolling
+To add scrolling following should be done.
+* parent > position:relative;
+* child > height:x px;
+* child > overflow-y:scroll;
