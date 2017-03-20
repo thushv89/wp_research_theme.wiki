@@ -29,3 +29,6 @@ To add scrolling following should be done.
 * parent > position:relative;
 * child > height:x px;
 * child > overflow-y:scroll;
+
+## Parralax
+Reference: [Parralax](https://www.w3schools.com/howto/howto_css_parallax.asp)
