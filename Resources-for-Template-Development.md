@@ -32,3 +32,6 @@ To add scrolling following should be done.
 
 ## Parralax
 Reference: [Parralax](https://www.w3schools.com/howto/howto_css_parallax.asp)
+
+## PreLoading Screen 
+Reference: [Tutorial](https://ihatetomatoes.net/create-custom-preloading-screen/)
